@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "symbolnettorch"
+version = "0.1.0"
+description = "PyTorch port of SymbolNet (H. F. Tsoi et al., arXiv:2401.09949)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Ho Fung Tsoi"}, {name = "Justin Bollhalder"}]
+requires-python = ">=3.9"
+dependencies = ["torch>=2.1", "numpy", "sympy"]
+
+[tool.setuptools]
+py-modules = ["symbolnettorch"]
