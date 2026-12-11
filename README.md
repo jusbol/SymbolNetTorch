@@ -8,6 +8,8 @@ PyTorch port of [SymbolNet](https://github.com/hftsoi/symbolnet), the neural sym
 pip install git+https://github.com/jusbol/SymbolNetTorch
 ```
 
+With torch < 2.3, also install numpy<2 (`pip install "numpy<2"`).
+
 ```python
 import symbolnettorch
 ```

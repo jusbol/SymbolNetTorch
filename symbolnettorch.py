@@ -12,8 +12,7 @@ extraction follow the original notebook; only the framework changes
 operation count. Port by J. Bollhalder (University of Zurich), written for
 arXiv:2611.30896.
 
-DRAFT: the license of this file is to be agreed with the original author
-before release.
+Released under the MIT license, see LICENSE.
 """
 import numpy as np
 import torch
